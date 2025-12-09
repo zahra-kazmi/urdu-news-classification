@@ -1,0 +1,26 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# Editor folders
+.vscode/
+.ipynb_checkpoints/
+
+# Data (ignore all csv except sample)
+data/*.csv
+!data/combined_articles_sample.csv
+
+# Large files
+*.vec
+*.zip
+*.npy
+*.pt
+*.pth
