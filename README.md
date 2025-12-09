@@ -8,7 +8,7 @@ This project classifies Urdu news articles into five categories:
 - International
 
 ## Repository Structure
-
+```
 urdu-news-classification/
 ├── data/
 │ └── combined_articles_sample.csv
@@ -26,7 +26,7 @@ urdu-news-classification/
 │ └── RandomForestClassifier.py
 ├── requirements.txt
 └── README.md
-
+```
 ## Project Summary
 
 - Scraped ~1800 Urdu news articles from major Pakistani news sites.
